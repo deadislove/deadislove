@@ -182,12 +182,14 @@ Waiting....
 
 ## 🏗️ Java Architecture Templates
 
-Waiting....
+- [Clean Architecture](https://github.com/deadislove/java-clean-arch-template) **[Latest]**
 
 ## 🏗️ Python Architecture Templates
 
 - [Onion architecture with DDD](https://github.com/deadislove/fastapi-onion-ddd-template)
 - [Modular Monolith Architecture](https://github.com/deadislove/fastapi-modular-monolith-template)
-- [Microkernel (Plug-in) architecture](https://github.com/deadislove/fastapi-microkernel-app-template) **[Latest]**
+- [Microkernel (Plug-in) architecture](https://github.com/deadislove/fastapi-microkernel-app-template) 
 
+### Advanced template
 
+Waiting....

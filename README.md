@@ -183,6 +183,7 @@ Waiting....
 ## 🏗️ Java Architecture Templates
 
 - [Clean Architecture](https://github.com/deadislove/java-clean-arch-template) **[Latest]**
+- [Modular Monolith Architecture](https://github.com/deadislove/java-modular-monolith-template) **[Latest]**
 
 ## 🏗️ Python Architecture Templates
 
